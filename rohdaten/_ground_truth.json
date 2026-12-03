@@ -1,0 +1,26 @@
+{
+  "vertrag_frist_tageregel": 4,
+  "vertrag_frist_wert_fehler": 1,
+  "vertrag_ende_nach_hoechstueberlassung": [
+    "M-002"
+  ],
+  "ketten_mit_anrechnung": [
+    "M-008",
+    "M-009"
+  ],
+  "ketten_neubeginn": [
+    "M-010"
+  ],
+  "open_shift": 96,
+  "plan_vs_vertrag": 67,
+  "unbekannte_vertrags_id": 6,
+  "einsatz_seit_unplausibel": 12,
+  "excel_fehlerwerte": 7,
+  "platzhalter_name": 10,
+  "pflichtfeld_fehlt": 3,
+  "einsatz_ausserhalb_vertrag": 8,
+  "dubletten": 15,
+  "zeilen_br_gesamt": 1679,
+  "vertraege": 33,
+  "konkretisierungen": 50
+}
